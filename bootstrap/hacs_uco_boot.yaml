@@ -1,0 +1,5 @@
+core_id: core:25
+init_modules:
+ - resonance_engine
+ - cobra_feeling
+ - holms_attic
